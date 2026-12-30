@@ -1,0 +1,15 @@
+# 带了真实 key 的配置文件绝不提交
+config.yaml
+
+# 真实告警数据 (含业务 IP, 不要提交)
+alerts.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ruff_cache/
+
+# 研判输出报告 (可能含真实 IP)
+report.md
+*.log
